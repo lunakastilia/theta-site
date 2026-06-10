@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>Тета-хилинг | Гармония тела и души</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', 'Raleway', 'Inter', system-ui, -apple-system, sans-serif;
+            background: #fefefe;
+            color: #2c2b2b;
+            line-height: 1.5;
+            scroll-behavior: smooth;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* Header */
+        header {
+            background: white;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            backdrop-filter: blur(10px);
+            background: rgba(255,255,255,0.92);
+        }
+
+        .header-flex {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 0;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            font-size: 1.8rem;
+            font-weight: 500;
+            letter-spacing: -0.5px;
+            background: linear-gradient(135deg, #9b6b9e, #d4b5a7);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+        }
+
+        .logo span {
+            font-size: 0.9rem;
+            background: none;
+            color: #9b6b9e;
+            -webkit-background-clip: unset;
+        }
+
+        .nav-links a {
+            margin-left: 32px;
+            text-decoration: none;
+            color: #3b3a3a;
+            font-weight: 500;
+            transition: 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: #b28bbf;
+        }
+
+        /* buttons */
+        .btn {
+            display: inline-block;
+            background: #c9abc9;
+            color: white;
+            padding: 12px 32px;
+            border-radius: 60px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.25s;
+            border: none;
+            cursor: pointer;
+            font-size: 1rem;
+        }
+
+        .btn:hover {
+            background: #a87daa;
+            transform: scale(1.02);
+            box-shadow: 0 8px 20px rgba(168,125,170,0.3);
+        }
+
+        .btn-outline {
+            background: transparent;
+            border: 1.5px solid #c9abc9;
+            color: #8b5a8e;
+        }
+
+        .btn-outline:hover {
+            background: #c9abc9;
+            color: white;
+        }
+
+        /* Hero */
+        .hero {
+            padding: 80px 0 70px;
+            background: linear-gradient(135deg, #fff9fc 0%, #f4edf5 100%);
+            border-radius: 0 0 40px 40px;
+        }
+
+        .hero-grid {
+            display: flex;
+            align-items: center;
+            gap: 50px;
+            flex-wrap: wrap;
+        }
+
+        .hero-text {
+            flex: 1;
+        }
+
+        .hero-text h1 {
+            font-size: 3.2rem;
+            font-weight: 600;
+            line-height: 1.2;
+            margin-bottom: 20px;
+            color: #2a242b;
+        }
+
+        .hero-text p {
+            font-size: 1.2rem;
+            color: #5b4f58;
+            margin-bottom: 32px;
+        }
+
+        .hero-img {
+            flex: 1;
+            text-align: center;
+            background: #e7dbeb;
+            padding: 30px 20px;
+            border-radius: 50px;
+            font-size: 4rem;
+        }
+
+        /* sections */
+        section {
+            padding: 80px 0;
+        }
+
+        .section-title {
+            text-align: center;
+            font-size: 2.4rem;
+            margin-bottom: 20px;
+            font-weight: 500;
+            color: #2c2c2c;
+        }
+
+        .section-sub {
+            text-align: center;
+            max-width: 700px;
+            margin: 0 auto 50px;
+            color: #6a5b64;
+            font-size: 1.1rem;
+        }
+
+        /* cards услуг */
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 32px;
+            margin-top: 20px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 32px;
+            padding: 28px 20px;
+            box-shadow: 0 12px 30px rgba(0,0,0,0.05);
+            transition: 0.2s;
+            text-align: center;
+            border: 1px solid #f1e7f3;
+        }
+
+        .service-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 25px 35px -10px rgba(128, 100, 130, 0.15);
+        }
+
+        .service-icon {
+            font-size: 3rem;
+            margin-bottom: 16px;
+        }
+
+        .service-card h3 {
+            font-size: 1.6rem;
+            margin-bottom: 12px;
+        }
+
+        .price {
+            font-size: 1.8rem;
+            font-weight: 700;
+            color: #9b6b9e;
+            margin: 16px 0;
+        }
+
+        .service-card p {
+            color: #5f5b5e;
+            margin-bottom: 20px;
+        }
+
+        /* about */
+        .about-wrap {
+            display: flex;
+            gap: 50px;
+            align-items: center;
+            flex-wrap: wrap;
+            background: #faf7fb;
+            padding: 40px;
+            border-radius: 48px;
+        }
+
+        .about-text {
+            flex: 1;
+        }
+
+        .about-text h3 {
+            font-size: 1.9rem;
+            margin-bottom: 20px;
+        }
+
+        .badge {
+            background: #e3d3e6;
+            color: #6d4270;
+            display: inline-block;
+            padding: 8px 18px;
+            border-radius: 40px;
+            font-size: 0.8rem;
+            margin-bottom: 20px;
+        }
+
+        /* отзывы */
+        .reviews-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .review {
+            background: white;
+            padding: 28px;
+            border-radius: 32px;
+            box-shadow: 0 6px 14px rgba(0,0,0,0.03);
+            border: 1px solid #f0e3f3;
+        }
+
+        .review p {
+            font-style: italic;
+            margin-bottom: 20px;
+            color: #4a3f46;
+        }
+
+        .review h4 {
+            color: #9b6b9e;
+        }
+
+        /* форма */
+        .form-card {
+            background: white;
+            max-width: 700px;
+            margin: 0 auto;
+            padding: 40px;
+            border-radius: 48px;
+            box-shadow: 0 20px 35px rgba(0,0,0,0.05);
+            border: 1px solid #e6d9ea;
+        }
+
+        .input-group {
+            margin-bottom: 20px;
+        }
+
+        input, select {
+            width: 100%;
+            padding: 14px 20px;
+            border-radius: 50px;
+            border: 1px solid #ddd0e0;
+            font-size: 1rem;
+            background: #fefcfd;
+        }
+
+        footer {
+            background: #f2eaf4;
+            padding: 40px 0;
+            text-align: center;
+            color: #5e4c64;
+            margin-top: 40px;
+            border-radius: 32px 32px 0 0;
+        }
+
+        @media (max-width: 750px) {
+            .hero-text h1 { font-size: 2.2rem; }
+            .section-title { font-size: 1.9rem; }
+            .nav-links a { margin-left: 16px; font-size: 0.9rem; }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="container header-flex">
+        <div class="logo">ThetaHealing® <span>| Тета-хилинг</span></div>
+        <div class="nav-links">
+            <a href="#about">О методе</a>
+            <a href="#services">Услуги</a>
+            <a href="#reviews">Отзывы</a>
+            <a href="#contact">Запись</a>
+        </div>
+    </div>
+</header>
+
+<main>
+    <!-- Hero -->
+    <div class="hero">
+        <div class="container hero-grid">
+            <div class="hero-text">
+                <h1>Тета-хилинг: исцеление через веру и подсознание</h1>
+                <p>Освободитесь от ограничений, проработайте глубинные убеждения и верните баланс в жизнь. Индивидуальные сеансы онлайн / офлайн.</p>
+                <a href="#contact" class="btn">Записаться на сеанс →</a>
+            </div>
+            <div class="hero-img">
+                ✨🌀💜 <br/>
+                <span style="font-size: 1rem;">Энергия & Гармония</span>
+            </div>
+        </div>
+    </div>
+
+    <!-- О методе -->
+    <section id="about">
+        <div class="container">
+            <div class="about-wrap">
+                <div class="about-text">
+                    <div class="badge">Что такое Тета-хилинг?</div>
+                    <h3>Метод, который меняет программы подсознания</h3>
+                    <p>Тета-хилинг (ThetaHealing®) — это медитативная техника, разработанная Вианной Стайбл. На тета-волнах мозга можно за считанные минуты найти коренные убеждения, блоки, страхи и заменить их на поддерживающие, позитивные программы.</p>
+                    <p>✅ Проработка здоровья, отношений, финансов<br>
+                    ✅ Снятие родовых сценариев<br>
+                    ✅ Возвращение внутреннего спокойствия и радости</p>
+                    <a href="#contact" class="btn-outline btn" style="margin-top: 20px;">Попробовать сеанс</a>
+                </div>
+                <div style="flex:0.7; font-size: 5rem; text-align: center;">🧘‍♀️🌿</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Услуги -->
+    <section id="services" style="background: #fefafd;">
+        <div class="container">
+            <h2 class="section-title">Сеансы и программы</h2>
+            <div class="section-sub">Индивидуальный подход — выбирайте то, что откликается именно вам</div>
+            <div class="services-grid">
+                <div class="service-card">
+                    <div class="service-icon">🌀</div>
+                    <h3>Базовый сеанс</h3>
+                    <p>Диагностика убеждений, снятие стресса, энергобаланс. Погружение в тета-состояние.</p>
+                    <div class="price">4500 ₽</div>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">💎</div>
+                    <h3>Глубокая проработка</h3>
+                    <p>Работа с повторяющимися проблемами, травмами, страхами и родовыми блоками.</p>
+                    <div class="price">6500 ₽</div>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">❤️</div>
+                    <h3>Здоровье и тело</h3>
+                    <p>Хронические ощущения, восстановление, работа с органами через убеждения.</p>
+                    <div class="price">5500 ₽</div>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
+                </div>
+                <div class="service-card">
+                    <div class="service-icon">📘</div>
+                    <h3>Курс «Интуиция»</h3>
+                    <p>4 сеанса + обучение самодиагностике, раскрытие дара предчувствия.</p>
+                    <div class="price">17 900 ₽</div>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Отзывы -->
+    <section id="reviews">
+        <div class="container">
+            <h2 class="section-title">Отзывы клиентов</h2>
+            <div class="reviews-grid">
+                <div class="review">
+                    <p>«После сеанса тета-хилинга ушла многолетняя тревога! По-другому смотрю на отношения с родителями. Огромная благодарность!»</p>
+                    <h4>— Екатерина, 34 года</h4>
+                </div>
+                <div class="review">
+                    <p>«Я сменила работу через месяц после проработки убеждения "я недостойна". Невероятный метод, рекомендую всем, кто чувствует застой.»</p>
+                    <h4>— Дмитрий, 41 год</h4>
+                </div>
+                <div class="review">
+                    <p>«Специалист очень бережно ведёт, я впервые ощутила такое глубокое расслабление. Колено перестало болеть после 2 сеансов!»</p>
+                    <h4>— Ольга, 29 лет</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Форма записи -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title">Запишитесь на сеанс</h2>
+            <div class="section-sub">Оставьте контакты, и я свяжусь с вами для согласования даты и времени.</div>
+            <div class="form-card">
+                <form action="#" method="post">
+                    <div class="input-group">
+                        <input type="text" placeholder="Ваше имя" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="tel" placeholder="Телефон / WhatsApp" required>
+                    </div>
+                    <div class="input-group">
+                        <input type="email" placeholder="Email (необязательно)">
+                    </div>
+                    <div class="input-group">
+                        <select>
+                            <option>Базовый сеанс (4500 ₽)</option>
+                            <option>Глубокая проработка (6500 ₽)</option>
+                            <option>Здоровье и тело (5500 ₽)</option>
+                            <option>Курс «Интуиция» (17900 ₽)</option>
+                        </select>
+                    </div>
+                    <div style="text-align: center;">
+                        <button type="submit" class="btn">Отправить заявку</button>
+                    </div>
+                    <p style="font-size: 0.75rem; text-align: center; margin-top: 20px;">Нажимая кнопку, вы соглашаетесь с обработкой данных. Сеансы онлайн в любом городе.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <div class="container">
+        <p>✨ Тета-хилинг | Инна Сертифицированный практик (ThetaHealing®)</p>
+        <p>📞 Telegram / WhatsApp: +7 (999) 123-45-67  |  📧 theta@harmony.ru</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">© 2025 — пространство внутренней гармонии</p>
+    </div>
+</footer>
+
+<script>
+    // небольшая интерактивность: показ алерта при отправке формы (имитация)
+    const form = document.querySelector('form');
+    if(form) {
+        form.addEventListener('submit', (e) => {
+            e.preventDefault();
+            alert('Спасибо! Ваша заявка принята. Я свяжусь с вами в ближайшее время 💜');
+            form.reset();
+        });
+    }
+</script>
+</body>
+</html>
