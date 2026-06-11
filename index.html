@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
-    <title>Тета-хилинг | Гармония тела и души</title>
+    <title>Тета-хилинг | Beyourbestversion | Путешествие в подсознание</title>
     <style>
         * {
             margin: 0;
@@ -45,7 +45,7 @@
         }
 
         .logo {
-            font-size: 1.8rem;
+            font-size: 1.6rem;
             font-weight: 500;
             letter-spacing: -0.5px;
             background: linear-gradient(135deg, #9b6b9e, #d4b5a7);
@@ -55,7 +55,7 @@
         }
 
         .logo span {
-            font-size: 0.9rem;
+            font-size: 0.8rem;
             background: none;
             color: #9b6b9e;
             -webkit-background-clip: unset;
@@ -124,7 +124,7 @@
         }
 
         .hero-text h1 {
-            font-size: 3.2rem;
+            font-size: 2.8rem;
             font-weight: 600;
             line-height: 1.2;
             margin-bottom: 20px;
@@ -132,18 +132,23 @@
         }
 
         .hero-text p {
-            font-size: 1.2rem;
+            font-size: 1.1rem;
             color: #5b4f58;
-            margin-bottom: 32px;
+            margin-bottom: 16px;
         }
 
         .hero-img {
             flex: 1;
             text-align: center;
-            background: #e7dbeb;
+            background: linear-gradient(135deg, #e7dbeb, #f5edf7);
             padding: 30px 20px;
             border-radius: 50px;
-            font-size: 4rem;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+        }
+
+        .hero-img img {
+            max-width: 100%;
+            border-radius: 30px;
         }
 
         /* sections */
@@ -155,8 +160,11 @@
             text-align: center;
             font-size: 2.4rem;
             margin-bottom: 20px;
-            font-weight: 500;
-            color: #2c2c2c;
+            font-weight: 600;
+            background: linear-gradient(135deg, #9b6b9e, #c9abc9);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
         }
 
         .section-sub {
@@ -170,7 +178,7 @@
         /* cards услуг */
         .services-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
             gap: 32px;
             margin-top: 20px;
         }
@@ -180,14 +188,14 @@
             border-radius: 32px;
             padding: 28px 20px;
             box-shadow: 0 12px 30px rgba(0,0,0,0.05);
-            transition: 0.2s;
+            transition: 0.3s;
             text-align: center;
             border: 1px solid #f1e7f3;
         }
 
         .service-card:hover {
-            transform: translateY(-6px);
-            box-shadow: 0 25px 35px -10px rgba(128, 100, 130, 0.15);
+            transform: translateY(-8px);
+            box-shadow: 0 25px 35px -10px rgba(128, 100, 130, 0.2);
         }
 
         .service-icon {
@@ -196,8 +204,9 @@
         }
 
         .service-card h3 {
-            font-size: 1.6rem;
+            font-size: 1.5rem;
             margin-bottom: 12px;
+            color: #2c2c2c;
         }
 
         .price {
@@ -207,9 +216,14 @@
             margin: 16px 0;
         }
 
+        .price small {
+            font-size: 0.9rem;
+            font-weight: normal;
+        }
         .service-card p {
             color: #5f5b5e;
             margin-bottom: 20px;
+            line-height: 1.4;
         }
 
         /* about */
@@ -218,9 +232,10 @@
             gap: 50px;
             align-items: center;
             flex-wrap: wrap;
-            background: #faf7fb;
-            padding: 40px;
+            background: linear-gradient(135deg, #faf7fb, #ffffff);
+            padding: 50px;
             border-radius: 48px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.03);
         }
 
         .about-text {
@@ -230,41 +245,108 @@
         .about-text h3 {
             font-size: 1.9rem;
             margin-bottom: 20px;
+            color: #2c2c2c;
         }
 
         .badge {
-            background: #e3d3e6;
+            background: linear-gradient(135deg, #e3d3e6, #d9c4dd);
             color: #6d4270;
             display: inline-block;
-            padding: 8px 18px;
+            padding: 8px 20px;
             border-radius: 40px;
-            font-size: 0.8rem;
+            font-size: 0.85rem;
+            font-weight: 600;
             margin-bottom: 20px;
         }
 
-        /* отзывы */
-        .reviews-grid {
+        .about-text p {
+            margin-bottom: 15px;
+            line-height: 1.6;
+        }
+
+        /* запросы - улучшенный дизайн */
+        .request-grid {
             display: grid;
-            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
-            gap: 30px;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 40px;
+            margin-top: 30px;
         }
-
-        .review {
+        .request-card {
             background: white;
-            padding: 28px;
-            border-radius: 32px;
-            box-shadow: 0 6px 14px rgba(0,0,0,0.03);
-            border: 1px solid #f0e3f3;
+            padding: 35px 30px;
+            border-radius: 45px;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+            transition: 0.3s;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+        .request-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 30px 50px rgba(155,107,158,0.15);
+        }
+        .request-card.problems { 
+            background: linear-gradient(135deg, #fff8f8, #ffffff);
+            border-bottom: 5px solid #e09e9e;
+        }
+        .request-card.goals { 
+            background: linear-gradient(135deg, #f5fff5, #ffffff);
+            border-bottom: 5px solid #9bc4a0;
+        }
+        .request-card h4 { 
+            margin-bottom: 25px; 
+            font-size: 1.5rem;
+            font-weight: 700;
+        }
+        .request-card.problems h4 { color: #c47a7a; }
+        .request-card.goals h4 { color: #7daa82; }
+        .request-card ul { 
+            text-align: left; 
+            list-style: none;
+            padding: 0;
+        }
+        .request-card li { 
+            margin: 15px 0; 
+            padding-left: 35px; 
+            position: relative;
+            font-size: 1.05rem;
+            font-weight: 500;
+        }
+        .request-card.problems li::before { 
+            content: "❌"; 
+            position: absolute; 
+            left: 0;
+            font-size: 1.1rem;
+        }
+        .request-card.goals li::before { 
+            content: "✅"; 
+            position: absolute; 
+            left: 0;
+            font-size: 1.1rem;
+        }
+        .request-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+        .request-bg {
+            position: absolute;
+            font-size: 6rem;
+            opacity: 0.03;
+            bottom: -20px;
+            right: -20px;
+            pointer-events: none;
         }
 
-        .review p {
-            font-style: italic;
-            margin-bottom: 20px;
-            color: #4a3f46;
-        }
-
-        .review h4 {
-            color: #9b6b9e;
+        .examples-block {
+            text-align: center;
+            margin-top: 50px;
+            padding: 30px;
+            background: linear-gradient(135deg, #f0e8f3, #ffffff);
+            border-radius: 50px;
+            max-width: 850px;
+            margin-left: auto;
+            margin-right: auto;
+            border: 1px solid #e6d9ea;
         }
 
         /* форма */
@@ -272,7 +354,7 @@
             background: white;
             max-width: 700px;
             margin: 0 auto;
-            padding: 40px;
+            padding: 45px;
             border-radius: 48px;
             box-shadow: 0 20px 35px rgba(0,0,0,0.05);
             border: 1px solid #e6d9ea;
@@ -289,21 +371,59 @@
             border: 1px solid #ddd0e0;
             font-size: 1rem;
             background: #fefcfd;
+            transition: 0.2s;
+        }
+
+        input:focus, select:focus {
+            outline: none;
+            border-color: #c9abc9;
+            box-shadow: 0 0 0 3px rgba(201,171,201,0.1);
+        }
+
+        .discount-banner {
+            background: linear-gradient(135deg, #c9abc9, #b28bbf);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            border-radius: 50px;
+            margin-top: 20px;
+            font-weight: 600;
         }
 
         footer {
-            background: #f2eaf4;
-            padding: 40px 0;
+            background: linear-gradient(135deg, #f2eaf4, #faf7fb);
+            padding: 50px 0;
             text-align: center;
             color: #5e4c64;
             margin-top: 40px;
             border-radius: 32px 32px 0 0;
         }
+        .telegram-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #2aabee;
+            color: white;
+            padding: 12px 28px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 600;
+            margin-top: 20px;
+            transition: 0.2s;
+        }
+        .telegram-link:hover {
+            background: #1e8bc3;
+            transform: scale(1.02);
+        }
 
         @media (max-width: 750px) {
-            .hero-text h1 { font-size: 2.2rem; }
-            .section-title { font-size: 1.9rem; }
-            .nav-links a { margin-left: 16px; font-size: 0.9rem; }
+            .hero-text h1 { font-size: 1.8rem; }
+            .section-title { font-size: 1.6rem; }
+            .nav-links a { margin-left: 16px; font-size: 0.8rem; }
+            .about-wrap { padding: 30px; }
+            .form-card { padding: 30px; }
+            .request-card { padding: 25px 20px; }
+            .request-card li { font-size: 0.9rem; }
         }
     </style>
 </head>
@@ -315,7 +435,7 @@
         <div class="nav-links">
             <a href="#about">О методе</a>
             <a href="#services">Услуги</a>
-            <a href="#reviews">Отзывы</a>
+            <a href="#requests">Запросы</a>
             <a href="#contact">Запись</a>
         </div>
     </div>
@@ -326,13 +446,15 @@
     <div class="hero">
         <div class="container hero-grid">
             <div class="hero-text">
-                <h1>Тета-хилинг: исцеление через веру и подсознание</h1>
+                <h1>Тета-хилинг как метод внутренней трансформации: исцеление через веру и подсознание</h1>
+                <p>Работа с подсознанием через медитацию в тета-биении, соединение с Высшим Я.</p>
+                <p>Убираем блоки в деньгах, любви, здоровье и находим своё место в системе.</p>
                 <p>Освободитесь от ограничений, проработайте глубинные убеждения и верните баланс в жизнь. Индивидуальные сеансы онлайн / офлайн.</p>
                 <a href="#contact" class="btn">Записаться на сеанс →</a>
             </div>
             <div class="hero-img">
-                ✨🌀💜 <br/>
-                <span style="font-size: 1rem;">Энергия & Гармония</span>
+                <img src="https://images.pexels.com/photos/6694548/pexels-photo-6694548.jpeg?w=400&h=400&fit=crop" alt="Медитация тета-хилинг, энергия" style="width: 100%; max-width: 300px; border-radius: 30px;">
+                <div style="margin-top: 10px;">✨🌀💜</div>
             </div>
         </div>
     </div>
@@ -342,73 +464,132 @@
         <div class="container">
             <div class="about-wrap">
                 <div class="about-text">
-                    <div class="badge">Что такое Тета-хилинг?</div>
+                    <div class="badge">Что такое тета-хилинг?</div>
                     <h3>Метод, который меняет программы подсознания</h3>
-                    <p>Тета-хилинг (ThetaHealing®) — это медитативная техника, разработанная Вианной Стайбл. На тета-волнах мозга можно за считанные минуты найти коренные убеждения, блоки, страхи и заменить их на поддерживающие, позитивные программы.</p>
-                    <p>✅ Проработка здоровья, отношений, финансов<br>
-                    ✅ Снятие родовых сценариев<br>
-                    ✅ Возвращение внутреннего спокойствия и радости</p>
+                    <p><strong>Тета-хилинг (ThetaHealing®)</strong> — это медитативная техника, разработанная Вианной Стайбл. На тета-волнах мозга можно за считанные минуты найти коренные убеждения, блоки, страхи и заменить их на поддерживающие, позитивные программы.</p>
+                    <p>✅ Проработка здоровья, отношений, финансов<br>✅ Снятие родовых сценариев<br>✅ Возвращение внутреннего спокойствия и радости</p>
+                    <p><strong>Метод внутренней трансформации.</strong> Работа с нашим подсознанием через медитацию в тета-биении, соединение с Высшим Я. Проработка страхов, глубинных установок и коренных убеждений, работа с повторяющимися сценариями в жизни.</p>
+                    <p>Наше сознание — только верхушка айсберга. Меняя коренные установки, мы продвигаемся на новый уровень.</p>
                     <a href="#contact" class="btn-outline btn" style="margin-top: 20px;">Попробовать сеанс</a>
                 </div>
-                <div style="flex:0.7; font-size: 5rem; text-align: center;">🧘‍♀️🌿</div>
+                <div style="flex:0.7; text-align: center;">
+                    <img src="https://images.pexels.com/photos/3822639/pexels-photo-3822639.jpeg?w=300&h=300&fit=crop" alt="Духовная практика, подсознание" style="width: 100%; max-width: 250px; border-radius: 40px; object-fit: cover;">
+                </div>
             </div>
         </div>
     </section>
 
-    <!-- Услуги -->
-    <section id="services" style="background: #fefafd;">
+    <!-- С каким запросом можно прийти (улучшенный дизайн) -->
+    <section id="requests" style="background: #fefafd;">
         <div class="container">
-            <h2 class="section-title">Сеансы и программы</h2>
-            <div class="section-sub">Индивидуальный подход — выбирайте то, что откликается именно вам</div>
+            <h2 class="section-title">С каким запросом можно прийти?</h2>
+            <div class="section-sub">Любой запрос — это возможность начать изменения. Вы можете прийти с болью или с желанием роста.</div>
+            <div class="request-grid">
+                <div class="request-card problems">
+                    <div class="request-icon">🌪️</div>
+                    <h4>❗️ Если вы не на своем месте, у вас:</h4>
+                    <ul>
+                        <li>проблемы со здоровьем</li>
+                        <li>нет денег</li>
+                        <li>нет радости/счастья</li>
+                        <li>нет энергии</li>
+                        <li>нет отношений/любви/страсти</li>
+                        <li>нет детей</li>
+                        <li>нет профессионального роста</li>
+                    </ul>
+                    <div class="request-bg">❌</div>
+                </div>
+                <div class="request-card goals">
+                    <div class="request-icon">🌟</div>
+                    <h4>✅ Если вы на своем месте, у вас есть:</h4>
+                    <ul>
+                        <li>здоровье</li>
+                        <li>деньги</li>
+                        <li>изобилие</li>
+                        <li>бонусы</li>
+                        <li>любовь, секс, отношения</li>
+                        <li>радость, энергия</li>
+                        <li>профессиональный рост</li>
+                    </ul>
+                    <div class="request-bg">✅</div>
+                </div>
+            </div>
+            <div class="examples-block">
+                <p style="font-size: 1.2rem; margin-bottom: 10px;">💬 <strong>Примеры запросов:</strong></p>
+                <p style="font-size: 1rem; color: #5e4c64;">на развитие / разрешить ситуацию на работе / в личной жизни / выйти на свое место / на любовь / деньги / отношения / здоровье</p>
+                <p style="font-size: 0.9rem; margin-top: 12px; color: #9b6b9e;">✨ С любым запросом можно прийти — я помогу найти корень и трансформировать ✨</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Как проходит сессия -->
+    <section>
+        <div class="container">
+            <div class="about-wrap" style="background: #ffffff; border:1px solid #f0e3f3;">
+                <div style="flex:0.7; text-align: center;">
+                    <img src="https://images.pexels.com/photos/4101550/pexels-photo-4101550.jpeg?w=300&h=300&fit=crop" alt="Zoom сессия, онлайн встреча" style="width: 100%; max-width: 250px; border-radius: 40px; object-fit: cover;">
+                </div>
+                <div class="about-text">
+                    <h3>Как проходит сессия?</h3>
+                    <p>Сеанс проходит <strong>онлайн в Zoom</strong>. Вы записываетесь на сессию в личных сообщениях по предоплате.</p>
+                    <p>🕒 Сессия идет <strong>1,5—2 часа</strong>. Подготовьте удобное для вас пространство, чтобы никто не мог побеспокоить.</p>
+                    <p><strong>Сколько сессий нужно?</strong> Количество зависит от ваших запросов. Каждый раз вы раскрываете новые слои убеждений. Меняя коренные установки, мы продвигаемся на новый уровень.</p>
+                    <p>🎯 <strong>Как получить результат?</strong> Только через действия. Какие — узнаете на сессии ➡️</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Продукты и цены -->
+    <section id="services">
+        <div class="container">
+            <h2 class="section-title">Продукты и цены</h2>
             <div class="services-grid">
+                <!-- Базовый сеанс -->
                 <div class="service-card">
                     <div class="service-icon">🌀</div>
                     <h3>Базовый сеанс</h3>
+                    <div class="price">350 AED</div>
                     <p>Диагностика убеждений, снятие стресса, энергобаланс. Погружение в тета-состояние.</p>
-                    <div class="price">4500 ₽</div>
                     <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
                 </div>
+                
+                <!-- Глубокая проработка -->
                 <div class="service-card">
                     <div class="service-icon">💎</div>
                     <h3>Глубокая проработка</h3>
+                    <div class="price">500 AED</div>
                     <p>Работа с повторяющимися проблемами, травмами, страхами и родовыми блоками.</p>
-                    <div class="price">6500 ₽</div>
                     <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
                 </div>
+                
+                <!-- Курс «Интуиция» -->
                 <div class="service-card">
-                    <div class="service-icon">❤️</div>
-                    <h3>Здоровье и тело</h3>
-                    <p>Хронические ощущения, восстановление, работа с органами через убеждения.</p>
-                    <div class="price">5500 ₽</div>
-                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
-                </div>
-                <div class="service-card">
-                    <div class="service-icon">📘</div>
+                    <div class="service-icon">📘✨</div>
                     <h3>Курс «Интуиция»</h3>
-                    <p>4 сеанса + обучение самодиагностике, раскрытие дара предчувствия.</p>
-                    <div class="price">17 900 ₽</div>
+                    <div class="price">1800 AED</div>
+                    <p>4 сессии + раскрытие интуитивного потенциала. Работа с Высшим Я, глубинные убеждения, развитие внутреннего чутья.</p>
                     <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
                 </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Отзывы -->
-    <section id="reviews">
-        <div class="container">
-            <h2 class="section-title">Отзывы клиентов</h2>
-            <div class="reviews-grid">
-                <div class="review">
-                    <p>«После сеанса тета-хилинга ушла многолетняя тревога! По-другому смотрю на отношения с родителями. Огромная благодарность!»</p>
-                    <h4>— Екатерина, 34 года</h4>
+                
+                <!-- Курс «Интуиция» в группе -->
+                <div class="service-card">
+                    <div class="service-icon">👥📘</div>
+                    <h3>Курс «Интуиция» в группе</h3>
+                    <div class="price">1000 AED</div>
+                    <p>4 эфира + чат (разбор ситуаций)</p>
+                    <p style="font-size:0.9rem;">🌿 Длительность: 1 месяц</p>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
                 </div>
-                <div class="review">
-                    <p>«Я сменила работу через месяц после проработки убеждения "я недостойна". Невероятный метод, рекомендую всем, кто чувствует застой.»</p>
-                    <h4>— Дмитрий, 41 год</h4>
-                </div>
-                <div class="review">
-                    <p>«Специалист очень бережно ведёт, я впервые ощутила такое глубокое расслабление. Колено перестало болеть после 2 сеансов!»</p>
-                    <h4>— Ольга, 29 лет</h4>
+                
+                <!-- Курс «Интуиция» + личное сопровождение -->
+                <div class="service-card">
+                    <div class="service-icon">⭐️📘</div>
+                    <h3>Курс «Интуиция» + личное сопровождение</h3>
+                    <div class="price">3000 AED</div>
+                    <p>➕ 4 эфира + сопровождение в личном чате (разбор ситуаций, поддержка на месяц)</p>
+                    <p style="font-size:0.9rem;">🔥 Максимальный результат</p>
+                    <a href="#contact" class="btn-outline btn" style="padding: 8px 24px;">Выбрать</a>
                 </div>
             </div>
         </div>
@@ -418,7 +599,7 @@
     <section id="contact">
         <div class="container">
             <h2 class="section-title">Запишитесь на сеанс</h2>
-            <div class="section-sub">Оставьте контакты, и я свяжусь с вами для согласования даты и времени.</div>
+            <div class="section-sub">Напишите мне в Telegram или оставьте заявку — я свяжусь с вами для согласования даты.</div>
             <div class="form-card">
                 <form action="#" method="post">
                     <div class="input-group">
@@ -432,17 +613,23 @@
                     </div>
                     <div class="input-group">
                         <select>
-                            <option>Базовый сеанс (4500 ₽)</option>
-                            <option>Глубокая проработка (6500 ₽)</option>
-                            <option>Здоровье и тело (5500 ₽)</option>
-                            <option>Курс «Интуиция» (17900 ₽)</option>
+                            <option>Базовый сеанс 350 AED</option>
+                            <option>Глубокая проработка 500 AED</option>
+                            <option>Курс «Интуиция» 1800 AED</option>
+                            <option>Курс «Интуиция» в группе 1000 AED</option>
+                            <option>Курс «Интуиция» + личное сопровождение 3000 AED</option>
                         </select>
                     </div>
                     <div style="text-align: center;">
                         <button type="submit" class="btn">Отправить заявку</button>
                     </div>
-                    <p style="font-size: 0.75rem; text-align: center; margin-top: 20px;">Нажимая кнопку, вы соглашаетесь с обработкой данных. Сеансы онлайн в любом городе.</p>
+                    <div class="discount-banner">
+                        🎁 Первое знакомство — скидка 30% на сессию! 🎁
+                    </div>
                 </form>
+                <div style="text-align: center; margin-top: 30px;">
+                    <a href="https://t.me/beyourbe" target="_blank" class="telegram-link">📩 Написать в Telegram</a>
+                </div>
             </div>
         </div>
     </section>
@@ -450,19 +637,19 @@
 
 <footer>
     <div class="container">
-        <p>✨ Тета-хилинг | Инна Сертифицированный практик (ThetaHealing®)</p>
-        <p>📞 Telegram / WhatsApp: +7 (999) 123-45-67  |  📧 theta@harmony.ru</p>
-        <p style="margin-top: 20px; font-size: 0.8rem;">© 2025 — пространство внутренней гармонии</p>
+        <p>💟 Be the best version of yourself 💟 Start today</p>
+        <p>📞 Telegram: @beyourbe | Сеансы онлайн в Zoom</p>
+        <p style="margin-top: 20px; font-size: 0.8rem;">© 2025 — Тета-хилинг | Путешествие в подсознание</p>
     </div>
 </footer>
 
 <script>
-    // небольшая интерактивность: показ алерта при отправке формы (имитация)
+    // имитация отправки формы
     const form = document.querySelector('form');
     if(form) {
         form.addEventListener('submit', (e) => {
             e.preventDefault();
-            alert('Спасибо! Ваша заявка принята. Я свяжусь с вами в ближайшее время 💜');
+            alert('Спасибо! Ваша заявка принята. Я свяжусь с вами в Telegram в ближайшее время 💜');
             form.reset();
         });
     }
